@@ -1,0 +1,17 @@
+{
+  "name": "dat-dbt-dimensional-star-schema",
+  "displayName": "Dimensional Fact and Dimension Modeling with dbt Tests (Mô hình hóa bảng Fact và Dimension theo Star Schema với dbt Tests)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-dbt-dimensional-star-schema",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Dimensional Fact and Dimension Modeling with dbt Tests | Mô hình hóa bảng Fact và Dimension theo Star Schema với dbt Tests - Thiết kế bảng Fact và Dimension chuẩn Kimball trong dbt",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-dbt-dimensional-star-schema (Mô hình hóa bảng Fact và Dimension theo Star Schema với dbt Tests) to my current task",
+    "Validate inputs and checklist for dat-dbt-dimensional-star-schema"
+  ]
+}
